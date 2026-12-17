@@ -9,3 +9,5 @@
 - `scripts/script.js` — логика загрузки видео, поиска и переключения роликов.
 
 Ссылка на репозиторий: <https://github.com/Arcada1/posmotri-v-okno-ad>
+
+Ссылка на GitHub Pages: <https://arcada1.github.io/posmotri-v-okno-ad/>
